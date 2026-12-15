@@ -12,7 +12,7 @@
 <a class="skip" href="#main">本文へ</a>
 <header id="top"><div class="wrap bar">
 <a class="logo" href="#top"><img src="mark.svg" alt="" width="30" height="30">VideoAtlas</a>
-<nav aria-label="メイン"><a href="#screens">操作動画</a><a href="#features">機能一覧</a><a href="#guide">使い方</a><a href="#faq">よくある質問</a></nav>
+<nav aria-label="メイン"><a href="#screens">操作動画</a><a href="#features">機能一覧</a><a href="#scraping">スクレイピング</a><a href="#guide">使い方</a><a href="#faq">よくある質問</a></nav>
 <a class="cta" href="#download">ダウンロード</a>
 </div></header>
 <main id="main">
@@ -89,6 +89,11 @@
 <p>再生画面の「ミニプレイヤー」を押すと、本編が小窓に移ります。マップをどこまで動かしても、再生中の映像は手元に残ります。</p>
 <p>動画を観ながら、別の作品にタグを付けたり「コレクション」へ追加したりできます。あとで選んだ作品だけをひとつの島にまとめて観ることもできます。</p>
 <div class="tip-box"><strong>ズームで本編を開くには</strong><p>ミニプレイヤーを閉じてマップの「ダイブ」をオンにします。ホイールを奥に回すか、画像をクリックすると本編が始まります。隣の作品へは矢印キーか <kbd>WASD</kbd>、マップに戻るには <kbd>Esc</kbd> を使えます。</p></div></div></div>
+<div class="feature">
+<button class="shot" aria-label="グリッド表示を拡大" aria-haspopup="dialog"><img loading="lazy" src="library.jpg" width="1440" height="900" alt="シンプルなグリッド表示で作品を並べ、カードサイズや並び順を調整する画面"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button>
+<div><p class="kicker">04 / グリッド・一覧表示</p><h2>定番のシンプルなグリッド表示にも対応</h2>
+<p>マップだけでなく、使い慣れたシンプルなグリッド表示やリスト表示にもワンクリックで切り替えられます。カードサイズをスライダーで調整し、登録順・品番順・長さ順・容量順で並べ替えながら素早く探せます。</p>
+<p>グリッド表示のまま「同時再生」をオンにすれば、並んだサムネイルをまとめて無音プレビューで見比べることもできます。縦長ジャケット表示やタイル表示、明るい配色（ライトテーマ）も選べます。</p></div></div>
 <div class="catalog">
 <div class="catalog-head"><h2>機能一覧</h2><p>マップ鑑賞を支える整理・検索・再生・管理の機能をまとめました。</p></div>
 <div class="catalog-grid">
@@ -101,10 +106,19 @@
 <details><summary>出演者のマップと名義の管理</summary><p>「女優一覧」ではリストやマップから気になる人を選び、出演作品をその場で再生できます。連携を許可した Stash-box から、別名義や写真を選んで取り込めます。</p><button class="shot cat-shot" aria-label="島を拡大した画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="island.jpg" width="1440" height="900" alt="同じグループに集まった作品を拡大して見比べる画面"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
 <details><summary>好きな場面をサムネイル・しおりに</summary><p>シークバーにポインターを置くと、再生位置を変えずに場面を確認できます。気に入ったひとコマを一覧用の画像にしたり、しおり一覧からいつでも呼び出したりできます。全画面では画面を埋める表示と映像全体を収める表示を選べます。</p><button class="shot cat-shot" aria-label="しおり一覧画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="cat-thumb.jpg" width="1440" height="900" alt="時刻付きサムネイルで場面を呼び出せるしおり一覧"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
 <details><summary>フォルダ監視と重複候補の確認</summary><p>登録先ごとに監視をオンにすると、起動中の変化を検出します。再生時間、容量、解像度、登録日で絞り込み、品番やファイルの一部が一致する重複候補を比較できます。自動削除や自動統合は行いません。</p><button class="shot cat-shot" aria-label="ライブラリ設定画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="cat-dups.jpg" width="1440" height="900" alt="複数ドライブのフォルダを登録・管理する設定画面"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
-<details><summary>品番・表紙の照合とタグの一括編集</summary><p>ファイル名から品番の候補を探し、手元にある品番付きの画像を表紙に設定できます。島をまとめて選ぶと、複数の作品に同じタグを一括で付けられます。タグの改名や統合は影響する作品数を見てから実行でき、個人用タグと除外タグも分けて管理できます。</p><button class="shot cat-shot" aria-label="タグ編集画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="editor.jpg" width="1440" height="900" alt="ミニプレイヤーで再生しながら別作品のタグと情報を編集する画面"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
+<details><summary>作品情報の取得（スクレイピング）とタグの一括編集</summary><p>ファイル名からの品番推測や手元の表紙画像・HTML/JSON によるローカル照合に加え、アプリ内の隔離小窓で開いた作品ページから品番・出演者・タグを取り込めます。ズレた項目はクリックで直して書式を保存・再利用でき、複数作品への一括スクレイピングや Stash-box 連携（任意設定）にも対応しています。島をまとめて選ぶとタグを一括付与でき、改名や統合も影響件数を確認してから実行できます。</p><button class="shot cat-shot" aria-label="タグ編集画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="editor.jpg" width="1440" height="900" alt="ミニプレイヤーで再生しながら別作品のタグと情報を編集する画面"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
 <details><summary>好みに合わせた画面と操作</summary><p>グリッド、縦長、タイル、リスト、マップの5種類の表示があります。明るい配色と暗い配色を切り替え、作品カードの大きさを調節できます。履歴、しおり、検索条件はそれぞれ移動やサイズ変更が可能で、Ctrl＋F で検索、Shift＋F10 で選択中項目のメニューを開けます。</p><button class="shot cat-shot" aria-label="ライトテーマ表示画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="cat-theme.jpg" width="1440" height="900" alt="明るい配色（ライトテーマ）に切り替えた作品一覧画面"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
 <details><summary>ローカル管理とバックアップ</summary><p>フォルダやドライブをまたいで登録し、元の動画を移動せずに整理できます。ライブラリの管理情報はバックアップできます（動画本体は別に保管してください）。プレビューの保存量や生成状況を確認し、失敗した項目を再試行できます。</p><button class="shot cat-shot" aria-label="キャッシュ管理画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="cat-backup.jpg" width="1440" height="900" alt="プレビュー動画の保存量と生成状況を確認できるキャッシュ管理画面"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
 </div></div></section>
+<section id="scraping" class="wrap guide-section">
+<div class="section-head"><h2>作品情報の取得（スクレイピング）</h2><p>タイトル・出演者・タグ・表紙の取り込みは、ローカル照合から外部連携まで3つの方法に対応しています。初期状態では外部通信を行わず、取得結果を確認してから必要な項目だけ保存できます。</p></div>
+<ol class="steps">
+<li><span class="step-no" aria-hidden="true">01</span><h3>ローカル照合（通信なし）</h3><p>ファイル名から品番の候補を自動で探し、手元にある品番付きの表紙画像や HTML / JSON から作品情報を取り込みます。オフライン環境のまま整理できます。</p></li>
+<li><span class="step-no" aria-hidden="true">02</span><h3>ページ取り込み・書式ルール</h3><p>アプリ内の隔離小窓で作品ページを開いて項目を取り込みます。ズレた項目はクリックで直して書式を保存でき、同じ形式のページなら複数作品へ一括スクレイピングできます。</p></li>
+<li><span class="step-no" aria-hidden="true">03</span><h3>Stash-box 連携（任意）</h3><p>「設定 → スクレイピング」で照合先と API キーを有効にすると、作品情報や出演者の別名義・写真を照合して取り込めます。候補を見比べて必要な項目だけ反映できます。</p></li>
+</ol>
+<div class="tip-box"><strong>外部サイトから取得する際の注意</strong><p>外部サイトを利用するときは、対象サイトの利用条件や自動取得の可否を確認のうえご利用ください。どの方法を使っても、元の動画ファイルやフォルダ構成は変更されません。</p></div>
+</section>
 <section id="guide" class="wrap guide-section">
 <div class="section-head"><h2>初めて使うときは</h2><p>まずは動画が数本入ったフォルダをひとつ選んでください。</p></div>
 <ol class="steps">
@@ -139,12 +153,15 @@
 <section id="faq" class="wrap row">
 <h2>よくある質問</h2>
 <div>
-<details><summary>動画は外部に送信されますか？</summary><p>フォルダの登録や作品の検索はPC内で完結します。作品情報や画像を外部から取得する機能は、送信先と内容を確認してから利用してください。</p></details>
-<details><summary>プレビューの保存先は？</summary><p>初期設定ではPC内のアプリ用データフォルダに保存され、設定の「キャッシュ」から任意の場所へ変更できます。プレビュー動画の保存先には <strong>SSD</strong> をおすすめします（作品数が増えても、マップやサムネイルの読み込み・Motion再生が軽快になります）。なお、プレビュー用の静止画・無音動画は暗号化せずに保存されます。自動保存をオフにしても既存のデータは残り、不要なデータは「キャッシュ管理」から削除できます。</p></details>
-<details><summary>プレビューは全作品に必要ですか？</summary><p>表紙だけでも探せます。生成する場合は全作品、指定フォルダ、お気に入り、表示した作品から範囲を選べます。あとから設定の「キャッシュ」で変更できます。</p></details>
-<details id="ffmpeg"><summary>プレビューが作れないときは？</summary><p>生成用の FFmpeg と ffprobe は本体に同梱されています。プレビューが作成できない場合は、ZIP版を途中で展開漏れしていないか、インストール先（VideoAtlas.exe の隣）の tools フォルダに ffmpeg.exe と ffprobe.exe がそろっているか確認してください。</p></details>
+<details><summary>動画ファイルや視聴履歴は外部に送信されますか？</summary><p>いいえ、送信されません。フォルダの登録、検索、プレビュー生成、再生まですべてPC内（ローカル）で完結します。Stash-box 連携などの外部取得機能は初期状態ではオフで、ご自身で設定した場合のみ通信します。</p></details>
+<details><summary>元の動画ファイルが変更・削除されることはありますか？</summary><p>ありません。動画ファイルは読み取り専用で扱うため、フォルダ登録やタグ整理を行っても元ファイルは移動・変更・削除されません。</p></details>
+<details><summary>作品名や出演者・タグを自動取得（スクレイピング）できますか？</summary><p>はい、3つの方法に対応しています。①ファイル名から品番を推測し、手元の表紙画像やHTML/JSONから取り込む「ローカル照合」、②アプリ内の隔離小窓で作品ページを開いて項目を取り込み、ズレた箇所をクリックで修正してルールを再利用できる「ページ取り込み」（複数作品への一括適用も可）、③「設定 → スクレイピング」で照合先を有効にする「Stash-box 連携」です。いずれも初期状態では外部通信を行わず、取得結果を確認してから必要な項目だけ保存できます。外部サイトを利用する際は対象サイトの利用条件をご確認ください。</p></details>
+<details><summary>無料公開ベータ版の「500作品上限」について教えてください</summary><p>無料公開ベータ版では、登録できる作品数が最大500作品までとなっています。500作品以内であれば利用期限はなく、ライブラリのバックアップやデータの取り出しもそのまま利用できます。</p></details>
+<details><summary>プレビューの保存先は変更できますか？</summary><p>はい。初期設定ではPC内のアプリ用データフォルダに保存されますが、設定の「キャッシュ」から任意のフォルダへ変更できます。作品数が増えてもマップ表示や Motion 再生が軽快になるよう、保存先には <strong>SSD</strong> をおすすめします。不要になったキャッシュは「キャッシュ管理」からいつでも削除できます。</p></details>
+<details><summary>プレビューは全作品に必要ですか？</summary><p>いいえ、表紙（静止画）だけでも探せます。プレビュー動画を作成する場合も、「全作品」「指定フォルダ」「お気に入り」「表示した作品」から生成範囲を選べ、あとから設定の「キャッシュ」で変更できます。</p></details>
+<details id="ffmpeg"><summary>プレビューが作れないときは？</summary><p>生成用のツール（FFmpeg / ffprobe）は本体に同梱されているため、追加のインストールは不要です。生成に失敗する場合は、ZIP版を展開せずにそのまま起動していないか、元動画のドライブが接続されているか、キャッシュ保存先に十分な空き容量があるかを確認のうえ、「キャッシュ管理」から再試行してください。</p></details>
 </div></section>
-<section id="news" class="wrap row"><h2>更新情報</h2><div class="news-item"><time datetime="2026-12-15">2026.12.15</time><h3>Windows 版（0.1.0 Beta）の配布を開始</h3><p>インストーラー版とZIP版を公開しました。初回起動時にプレビューの生成範囲を選べます。</p></div></section>
+<section id="news" class="wrap row"><h2>更新情報</h2><div class="news-item"><time datetime="2026-12-15">2026.12.15</time><h3>Windows 版（0.1.0 Public Beta）を公開</h3><p>インストーラー版とZIP版の配布を開始しました。動くマップ（Motion）、ズームからの本編ダイブ・最大8本の同時再生、ミニプレイヤー、しおり・タグ整理などの機能をお試しいただけます。</p></div></section>
 </main>
 <footer class="wrap bar"><a class="logo" href="#top"><img src="mark.svg" width="24" height="24" alt="">VideoAtlas</a><a class="to-top" href="#top">先頭へ ↑</a></footer>
 </body></html>
