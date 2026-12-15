@@ -38,6 +38,7 @@
 <video controls muted playsinline loop preload="metadata" width="1440" height="900" src="dive.mp4" aria-label="2,400作品のマップから全画面再生へ。ズームアウトし、ミニプレイヤーで再生しながら島を移動する操作動画（音楽付き）" aria-describedby="caption"></video>
 <button hidden class="shot" aria-label="画面を拡大" aria-haspopup="dialog">
 <img src="map.jpg" width="1440" height="900" fetchpriority="high" alt="2,400作品を48の島に分けたマップ">
+<img hidden src="wall.jpg" width="1440" height="900" alt="グループごとに四角く並べるマップの整列表示画面">
 <img hidden src="island.jpg" width="1440" height="900" alt="74作品の「ライブ」の島を拡大した画面">
 <img hidden src="full.jpg" width="1440" height="900" alt="「ライブ」の島からライブ映像を全画面再生">
 <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span>
@@ -47,6 +48,7 @@
 <div class="modes" role="group" aria-label="操作動画とスクリーンショット">
 <button aria-pressed="true">操作動画</button>
 <button aria-pressed="false">マップ全体</button>
+<button aria-pressed="false">整列表示</button>
 <button aria-pressed="false">島を拡大</button>
 <button aria-pressed="false">全画面再生</button>
 </div>
@@ -99,23 +101,23 @@
 <div class="catalog-grid">
 <details open><summary>自分の好みで島を作る</summary><p>タグや出演者、シリーズ、メーカー、レーベル、品番の先頭の文字で島を作れます。「重複」をオンにすると、ひとつの作品を複数の島に表示できます。「コレクション」では作品を自分で選んで島を作れます。検索条件ごとに位置と倍率を覚えます。</p><button class="shot cat-shot" aria-label="島の分類画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="groups.jpg" width="1440" height="900" alt="タグやシリーズごとに自動で島に分かれたマップ画面"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
 <details open><summary>検索・絞り込み・並べ替え</summary><p>作品名、品番、出演者、タグで検索できます。お気に入り、未視聴、タイトル未設定、タグなしで絞り込めます。新着順、長さ順、容量順のほか、品番の数字を正しく並べる品番順も選べます。</p><button class="shot cat-shot" aria-label="検索・絞り込み画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="library.jpg" width="1440" height="900" alt="キーワード検索と並び替え・カードサイズ調整を行う一覧画面"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
-<details><summary>動くマップとプレビューの画質</summary><p>Motion は専用動画を使ってマップ上の作品をまとめて動かします。通常のプレビューを使う WebGPU 表示も試せます。対応環境では拡大に合わせて映像が精細になり、非対応なら標準方式に戻ります。</p><button class="shot cat-shot" aria-label="Motionマップ全体画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="map.jpg" width="1440" height="900" alt="Motionモードで全体表示のまま動くマップ画面"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
+<details><summary>動くマップと配置の切り替え（島・整列・敷き詰め）</summary><p>マップは丸くまとめる「島」配置のほか、グループごとに四角く並べる「整列」表示や隙間なく敷き詰める表示にもワンクリックで切り替えられます。Motion は専用動画を使ってマップ上の作品をまとめて動かし、対応環境では拡大に合わせて映像が精細になります。</p><button class="shot cat-shot" aria-label="マップの整列表示画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="wall.jpg" width="1440" height="900" alt="Motionモードでグループごとに四角く並べたマップの整列表示画面"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
 <details><summary>最大8本の本編を並べて再生</summary><p>ダイブの「複数」をオンにすると、別の作品を開いても前の映像を無音で残せます。作品ごとに再生位置を変え、音を出したい映像をクリックして切り替えます。全画面では背後の再生を一時停止します。負荷はPCと映像によって変わります。</p><button class="shot cat-shot" aria-label="複数同時再生画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="multi.jpg" width="1440" height="900" alt="マップ上で複数の本編を同時に再生する画面"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
 <details><summary>場面を細かく見返す</summary><p>0.5〜2倍速、コマ送り、区間リピート、時刻指定に対応しています。矢印キーで5秒、Shiftとの組み合わせで30秒ずつ移動できます。映像にフォーカスして B キーを押すと、その場面にしおりを残せます。</p><button class="shot cat-shot" aria-label="本編再生画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="full.jpg" width="1440" height="900" alt="本編の全画面再生ビュー"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
 <details><summary>再生履歴・続きから再生</summary><p>履歴を作品名、品番、ファイル名で検索できます。視聴途中の作品は続きから開けます。ダイブで開くときも、プレビュー中の場面と前回の続きのどちらを優先するか選べます。</p><button class="shot cat-shot" aria-label="再生履歴画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="cat-history.jpg" width="1440" height="900" alt="再生履歴の検索と続きから再生ボタンの一覧"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
 <details><summary>出演者のマップと名義の管理</summary><p>「女優一覧」ではリストやマップから気になる人を選び、出演作品をその場で再生できます。連携を許可した Stash-box から、別名義や写真を選んで取り込めます。</p><button class="shot cat-shot" aria-label="島を拡大した画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="island.jpg" width="1440" height="900" alt="同じグループに集まった作品を拡大して見比べる画面"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
 <details><summary>好きな場面をサムネイル・しおりに</summary><p>シークバーにポインターを置くと、再生位置を変えずに場面を確認できます。気に入ったひとコマを一覧用の画像にしたり、しおり一覧からいつでも呼び出したりできます。全画面では画面を埋める表示と映像全体を収める表示を選べます。</p><button class="shot cat-shot" aria-label="しおり一覧画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="cat-thumb.jpg" width="1440" height="900" alt="時刻付きサムネイルで場面を呼び出せるしおり一覧"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
 <details><summary>フォルダ監視と重複候補の確認</summary><p>登録先ごとに監視をオンにすると、起動中の変化を検出します。再生時間、容量、解像度、登録日で絞り込み、品番やファイルの一部が一致する重複候補を比較できます。自動削除や自動統合は行いません。</p><button class="shot cat-shot" aria-label="ライブラリ設定画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="cat-dups.jpg" width="1440" height="900" alt="複数ドライブのフォルダを登録・管理する設定画面"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
-<details><summary>作品情報の取得（スクレイピング）とタグの一括編集</summary><p>ファイル名からの品番推測や手元の表紙画像・HTML/JSON によるローカル照合に加え、アプリ内の隔離小窓で開いた作品ページから品番・出演者・タグを取り込めます。ズレた項目はクリックで直して書式を保存・再利用でき、複数作品への一括スクレイピングや Stash-box 連携（任意設定）にも対応しています。島をまとめて選ぶとタグを一括付与でき、改名や統合も影響件数を確認してから実行できます。</p><button class="shot cat-shot" aria-label="タグ編集画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="editor.jpg" width="1440" height="900" alt="ミニプレイヤーで再生しながら別作品のタグと情報を編集する画面"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
+<details><summary>作品情報の取得（スクレイピング）とタグの一括編集</summary><p>アプリ内の隔離小窓で開いた作品ページから品番・出演者・タグ・表紙を取り込み、ズレた項目はクリックで直して書式ルールを保存・再利用できます。複数作品への一括スクレイピングや Stash-box 連携（任意設定）にも対応しています。島をまとめて選ぶとタグを一括付与でき、改名や統合も影響件数を確認してから実行できます。</p><button class="shot cat-shot" aria-label="タグ編集画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="editor.jpg" width="1440" height="900" alt="ミニプレイヤーで再生しながら別作品のタグと情報を編集する画面"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
 <details><summary>好みに合わせた画面と操作</summary><p>グリッド、縦長、タイル、リスト、マップの5種類の表示があります。明るい配色と暗い配色を切り替え、作品カードの大きさを調節できます。履歴、しおり、検索条件はそれぞれ移動やサイズ変更が可能で、Ctrl＋F で検索、Shift＋F10 で選択中項目のメニューを開けます。</p><button class="shot cat-shot" aria-label="ライトテーマ表示画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="cat-theme.jpg" width="1440" height="900" alt="明るい配色（ライトテーマ）に切り替えた作品一覧画面"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
 <details><summary>ローカル管理とバックアップ</summary><p>フォルダやドライブをまたいで登録し、元の動画を移動せずに整理できます。ライブラリの管理情報はバックアップできます（動画本体は別に保管してください）。プレビューの保存量や生成状況を確認し、失敗した項目を再試行できます。</p><button class="shot cat-shot" aria-label="キャッシュ管理画面を拡大" aria-haspopup="dialog"><img loading="lazy" src="cat-backup.jpg" width="1440" height="900" alt="プレビュー動画の保存量と生成状況を確認できるキャッシュ管理画面"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>拡大</span></button></details>
 </div></div></section>
 <section id="scraping" class="wrap guide-section">
-<div class="section-head"><h2>作品情報の取得（スクレイピング）</h2><p>タイトル・出演者・タグ・表紙の取り込みは、ローカル照合から外部連携まで3つの方法に対応しています。初期状態では外部通信を行わず、取得結果を確認してから必要な項目だけ保存できます。</p></div>
+<div class="section-head"><h2>作品情報の取得（スクレイピング）</h2><p>タイトル・出演者・タグ・表紙の取り込みは、隔離小窓からのページ取り込み、書式ルールを使った一括取得、Stash-box 連携に対応しています。初期状態では外部通信を行わず、取得結果を確認してから必要な項目だけ保存できます。</p></div>
 <ol class="steps">
-<li><span class="step-no" aria-hidden="true">01</span><h3>ローカル照合（通信なし）</h3><p>ファイル名から品番の候補を自動で探し、手元にある品番付きの表紙画像や HTML / JSON から作品情報を取り込みます。オフライン環境のまま整理できます。</p></li>
-<li><span class="step-no" aria-hidden="true">02</span><h3>ページ取り込み・書式ルール</h3><p>アプリ内の隔離小窓で作品ページを開いて項目を取り込みます。ズレた項目はクリックで直して書式を保存でき、同じ形式のページなら複数作品へ一括スクレイピングできます。</p></li>
-<li><span class="step-no" aria-hidden="true">03</span><h3>Stash-box 連携（任意）</h3><p>「設定 → スクレイピング」で照合先と API キーを有効にすると、作品情報や出演者の別名義・写真を照合して取り込めます。候補を見比べて必要な項目だけ反映できます。</p></li>
+<li><span class="step-no" aria-hidden="true">01</span><h3>隔離小窓でページから取り込む</h3><p>アプリ内の隔離小窓で作品ページを開いて取り込みます。品番・タイトル・出演者・タグ・表紙を抽出し、ズレた項目はクリックで直して書式ルールとして保存できます。</p></li>
+<li><span class="step-no" aria-hidden="true">02</span><h3>保存した書式で一括スクレイピング</h3><p>一度覚えたサイトの書式ルールを使って、複数の作品へまとめて情報を取得できます。取り込み前に結果を見比べ、必要な項目だけを選んで反映できます。</p></li>
+<li><span class="step-no" aria-hidden="true">03</span><h3>Stash-box 連携（任意）</h3><p>「設定 → スクレイピング」で照合先と API キーを有効にすると、作品情報や出演者の別名義・写真を照合して取り込めます。候補を確認してから反映できます。</p></li>
 </ol>
 <div class="tip-box"><strong>外部サイトから取得する際の注意</strong><p>外部サイトを利用するときは、対象サイトの利用条件や自動取得の可否を確認のうえご利用ください。どの方法を使っても、元の動画ファイルやフォルダ構成は変更されません。</p></div>
 </section>
@@ -155,7 +157,7 @@
 <div>
 <details><summary>動画ファイルや視聴履歴は外部に送信されますか？</summary><p>いいえ、送信されません。フォルダの登録、検索、プレビュー生成、再生まですべてPC内（ローカル）で完結します。Stash-box 連携などの外部取得機能は初期状態ではオフで、ご自身で設定した場合のみ通信します。</p></details>
 <details><summary>元の動画ファイルが変更・削除されることはありますか？</summary><p>ありません。動画ファイルは読み取り専用で扱うため、フォルダ登録やタグ整理を行っても元ファイルは移動・変更・削除されません。</p></details>
-<details><summary>作品名や出演者・タグを自動取得（スクレイピング）できますか？</summary><p>はい、3つの方法に対応しています。①ファイル名から品番を推測し、手元の表紙画像やHTML/JSONから取り込む「ローカル照合」、②アプリ内の隔離小窓で作品ページを開いて項目を取り込み、ズレた箇所をクリックで修正してルールを再利用できる「ページ取り込み」（複数作品への一括適用も可）、③「設定 → スクレイピング」で照合先を有効にする「Stash-box 連携」です。いずれも初期状態では外部通信を行わず、取得結果を確認してから必要な項目だけ保存できます。外部サイトを利用する際は対象サイトの利用条件をご確認ください。</p></details>
+<details><summary>作品名や出演者・タグを自動取得（スクレイピング）できますか？</summary><p>はい。アプリ内の隔離小窓で作品ページを開いて項目を取り込み、ズレた箇所をクリックで直して書式ルールを保存すれば、複数作品への一括スクレイピングにも再利用できます。また「設定 → スクレイピング」で照合先を有効にすれば Stash-box 連携も利用できます。いずれも初期状態では外部通信を行わず、取得結果を確認してから必要な項目だけ保存できます。外部サイトを利用する際は対象サイトの利用条件をご確認ください。</p></details>
 <details><summary>無料公開ベータ版の「500作品上限」について教えてください</summary><p>無料公開ベータ版では、登録できる作品数が最大500作品までとなっています。500作品以内であれば利用期限はなく、ライブラリのバックアップやデータの取り出しもそのまま利用できます。</p></details>
 <details><summary>プレビューの保存先は変更できますか？</summary><p>はい。初期設定ではPC内のアプリ用データフォルダに保存されますが、設定の「キャッシュ」から任意のフォルダへ変更できます。作品数が増えてもマップ表示や Motion 再生が軽快になるよう、保存先には <strong>SSD</strong> をおすすめします。不要になったキャッシュは「キャッシュ管理」からいつでも削除できます。</p></details>
 <details><summary>プレビューは全作品に必要ですか？</summary><p>いいえ、表紙（静止画）だけでも探せます。プレビュー動画を作成する場合も、「全作品」「指定フォルダ」「お気に入り」「表示した作品」から生成範囲を選べ、あとから設定の「キャッシュ」で変更できます。</p></details>
