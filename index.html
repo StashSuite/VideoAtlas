@@ -124,7 +124,7 @@
 <section id="guide" class="wrap guide-section">
 <div class="section-head"><h2>初めて使うときは</h2><p>まずは動画が数本入ったフォルダをひとつ選んでください。</p></div>
 <ol class="steps">
-<li><span class="step-no" aria-hidden="true">01</span><h3>フォルダを登録する</h3><p>インストーラーを実行するか、ZIP版を展開して VideoAtlas.exe を起動します。「ライブラリ設定を開く」からフォルダを追加しても、元の動画はそのままの場所に残ります。</p></li>
+<li><span class="step-no" aria-hidden="true">01</span><h3>フォルダを登録する</h3><p>インストーラーを実行し、VideoAtlas を起動します。「ライブラリ設定を開く」からフォルダを追加しても、元の動画はそのままの場所に残ります。</p></li>
 <li><span class="step-no" aria-hidden="true">02</span><h3>表紙や短い映像から探す</h3><p>「表紙」で一覧を眺めるほか、「同時再生」で複数のプレビューを無音で見比べられます。マップでまとめて動かす「Motion」には専用動画の追加生成が必要です。プレビュー動画の保存先には読み込みが速い SSD をおすすめします。</p></li>
 <li><span class="step-no" aria-hidden="true">03</span><h3>ズームで本編へ、好きな場面にしおりを</h3><p>マップからホイールを回すだけで本編再生へ入れます。お気に入りの場面に <kbd>B</kbd> キーでしおりを付ければ、次はサイドバーからすぐ呼び出せます。</p></li>
 </ol>
@@ -139,16 +139,11 @@
 <strong>インストーラー版</strong>
 <span>VideoAtlas-Setup.exe・約 61.4 MiB</span>
 </a>
-<a class="dl-btn" href="https://github.com/StashSuite/VideoAtlas/releases/download/v0.1.1/VideoAtlas-0.1.1.zip" download>
-<strong>ZIP版</strong>
-<span>VideoAtlas-0.1.1.zip・約 60.6 MiB</span>
-</a>
 </div>
 <p class="signing-note">この公開ベータ版には Windows のコード署名がないため、起動時に「発行元不明」と表示される場合があります。</p>
 <details class="checksums">
 <summary>照合用 SHA-256</summary>
 <p><code>VideoAtlas-Setup.exe</code><br><code>f7e9b2440df0fb016483f0a66f0bf8bc9c9778d7c083013249ba9ff211d8da95</code></p>
-<p><code>VideoAtlas-0.1.1.zip</code><br><code>20d796876f5fe65163a19dda0566df881170f144d277a8475166e5febbf707fd</code></p>
 </details>
 </div>
 <dl><dt>バージョン</dt><dd>0.1.1 Public Beta</dd><dt>動作環境</dt><dd>Windows 11 x64<br>WebView2 Runtime</dd><dt>プレビュー保存先</dt><dd>SSD 推奨（設定で変更可）</dd><dt>登録上限</dt><dd>500作品（無料公開ベータ版）</dd><dt>利用条件</dt><dd>無料・期限なし・アカウント不要</dd></dl>
@@ -162,19 +157,19 @@
 <details><summary>無料公開ベータ版の「500作品上限」について教えてください</summary><p>無料公開ベータ版では、登録できる作品数が最大500作品までとなっています。500作品以内であれば利用期限はなく、ライブラリのバックアップやデータの取り出しもそのまま利用できます。将来的に無制限の有償版をリリースする予定です。</p></details>
 <details><summary>プレビューの保存先は変更できますか？</summary><p>はい。初期設定ではPC内のアプリ用データフォルダに保存されますが、設定の「キャッシュ」から任意のフォルダへ変更できます。作品数が増えてもマップ表示や Motion 再生が軽快になるよう、保存先には <strong>SSD</strong> をおすすめします。不要になったキャッシュは「キャッシュ管理」からいつでも削除できます。</p></details>
 <details><summary>プレビューは全作品に必要ですか？</summary><p>いいえ、表紙（静止画）だけでも探せます。プレビュー動画を作成する場合も、「全作品」「指定フォルダ」「お気に入り」「表示した作品」から生成範囲を選べ、あとから設定の「キャッシュ」で変更できます。</p></details>
-<details id="ffmpeg"><summary>プレビューが作れないときは？</summary><p>生成用のツール（FFmpeg / ffprobe）は本体に同梱されているため、追加のインストールは不要です。生成に失敗する場合は、ZIP版を展開せずにそのまま起動していないか、元動画のドライブが接続されているか、キャッシュ保存先に十分な空き容量があるかを確認のうえ、「キャッシュ管理」から再試行してください。</p></details>
+<details id="ffmpeg"><summary>プレビューが作れないときは？</summary><p>生成用のツール（FFmpeg / ffprobe）は本体に同梱されているため、追加のインストールは不要です。生成に失敗する場合は、元動画のドライブが接続されているか、キャッシュ保存先に十分な空き容量があるかを確認のうえ、「キャッシュ管理」から再試行してください。</p></details>
 </div></section>
 <section id="news" class="wrap row"><h2>更新情報</h2><div class="release-list"><article class="news-item">
 <time datetime="2026-12-17">2026.12.17</time><h3>Windows 版 0.1.1 公開ベータ</h3>
 <p>インストーラー版ではアプリ内で更新を確認できるようになりました。複数フォルダの絞り込みがすぐに反映され、編集履歴から作品ごとに保存を取り消せます。</p>
-<p>0.1.0 をお使いの方は、編集中の内容を保存してアプリを終了し、手動で更新してください。インストーラー版は以前と同じ場所に上書きします。ZIP版は今後も手動で更新し、新しいフォルダに展開してください。</p>
+<p>0.1.0 をお使いの方は、編集中の内容を保存してアプリを終了し、手動で更新してください。すでにインストール済みの場合は、以前と同じ場所に上書きします。</p>
 <details><summary>アプリの更新とお知らせ（インストーラー版）</summary><ul><li>設定から更新を確認し、アプリ内で「更新して再起動」を選べます。</li><li>起動時の確認をオンにすると、更新があるときは右上に矢印が表示されます。</li><li>未読のお知らせはベルから確認できます。更新とお知らせの自動確認は個別に設定でき、初期設定ではどちらもオフです。</li></ul></details>
 <details><summary>動画の登録と絞り込み</summary><ul><li>複数の動画ファイルをメイン画面にまとめてドロップして登録できます。</li><li>複数のフォルダを選び、該当する作品をまとめて表示できます。</li><li>フォルダの選択や解除、「直下のみ」の切り替えが一覧にすぐ反映されます。検索語はそのまま残ります。</li><li>動画の登録状況を確認しながら、ほかの操作を続けられます。</li></ul></details>
 <details><summary>一覧とマップ</summary><ul><li>表示切り替えの先頭をマップにしました。</li><li>サムネイルのサイズ調整とマップのズームを、どの表示でも切り替えボタンの左にまとめました。</li><li>一覧上部のプレビュー準備状況と、ダイブ再生中の終了案内を非表示にしました。</li><li>設定を左下の歯車に移動しました。キーボード操作の説明を更新し、ダイブ再生の開始と終了を分けて記載しました。</li></ul></details>
 <details><summary>再生とプレビュー</summary><ul><li>再生履歴にサムネイルを表示し、画面幅に応じて配置を調整しました。</li><li>マップを移動するときに読み込み済みのプレビューを再利用し、動画の再読み込みを減らしました。</li><li>同時再生中の描画処理を見直し、ウィンドウが背面にあるときの負荷を抑えました。</li></ul></details>
 <details><summary>編集履歴</summary><ul><li>「変更履歴」を「編集履歴」に改め、直近30件から戻したい編集を選べるようにしました。</li><li>一括保存した作品も1件ずつ戻せます。同じ作品を続けて編集した場合は、新しい順に戻せます。</li></ul></details>
 <p><a href="#download">0.1.1 をダウンロード</a>　<a href="https://github.com/StashSuite/VideoAtlas/releases/download/v0.1.1/VideoAtlas-0.1.1-sources.zip">同梱ソフトの対応ソース</a></p>
-</article><div class="news-item"><time datetime="2026-12-15">2026.12.15</time><h3>Windows 版（0.1.0 Public Beta）を公開</h3><p>インストーラー版とZIP版の配布を開始しました。動くマップ（Motion）、ズームからの本編ダイブ・最大8本の同時再生、ミニプレイヤー、しおり・タグ整理などの機能をお試しいただけます。</p></div></div></section>
+</article><div class="news-item"><time datetime="2026-12-15">2026.12.15</time><h3>Windows 版（0.1.0 Public Beta）を公開</h3><p>Windows 版の配布を開始しました。動くマップ（Motion）、ズームからの本編ダイブ・最大8本の同時再生、ミニプレイヤー、しおり・タグ整理などの機能をお試しいただけます。</p></div></div></section>
 </main>
 <footer class="wrap bar"><a class="logo" href="#top"><img src="mark.svg" width="24" height="24" alt="">VideoAtlas</a><a class="to-top" href="#top">先頭へ ↑</a></footer>
 </body></html>
