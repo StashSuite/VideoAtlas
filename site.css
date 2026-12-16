@@ -199,3 +199,21 @@ dialog button:hover{border-color:var(--gold-line);color:var(--gold)}
   summary{font-size:15.5px}
   body{font-size:15px}
 }
+
+.release-list{min-width:0}
+.news-item+.news-item{border-top:1px solid var(--rule);margin-top:36px;padding-top:30px}
+.news-item details{border-top:1px solid var(--rule)}
+.news-item li{margin:0 0 10px;line-height:1.75}
+.news-item ul{padding-left:1.3em;margin:0 0 22px}
+.news-item p{margin:14px 0 22px}
+.news-item a,#download p a{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+#download .signing-note{font-size:14px;margin:16px 0}
+@media(max-width:1100px){
+  header nav{display:flex;margin-left:auto;font-size:13px}
+  header nav a:not([href="#news"]){display:none}
+}
+@media(max-width:380px){
+  header .bar{gap:4px}
+  header .cta{padding:5px 7px}
+  header nav{font-size:12px}
+}
