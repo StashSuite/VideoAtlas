@@ -99,15 +99,34 @@ kbd{border:1px solid #6b7080;background:var(--surface-2);border-radius:5px;paddi
 .tip-box strong{display:block;font-size:14px;color:var(--ink);margin-bottom:6px}
 .tip-box p{margin:0;font-size:13.5px;line-height:1.8}
 
-.catalog{padding:76px 0;border-top:1px solid var(--rule)}
-.catalog-head{margin-bottom:28px}
-.catalog-head p{margin-top:8px}
-.catalog-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px;align-items:start}
-.catalog details{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:0 20px;transition:border-color .16s ease}
-.catalog details[open]{border-color:var(--gold-line)}
-.catalog summary{font-size:16px;padding:16px 0}
-.catalog details p{margin:0 0 14px;font-size:14.5px;line-height:1.85}
-.catalog .cat-shot{margin:0 0 20px;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.35),0 0 0 1px var(--rule)}
+.catalog{padding:52px 0 72px;border-top:1px solid var(--rule)}
+.catalog-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-bottom:28px}
+.catalog-links{display:none}
+.catalog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 20px}
+.catalog-group{display:grid;grid-row:span 5;grid-template-rows:subgrid;min-width:0}
+.catalog-group h3{display:flex;align-items:center;gap:12px;font-size:18px;margin-bottom:4px}
+.catalog-group h3 span{font:600 13px 'Segoe UI',sans-serif;letter-spacing:.06em;color:var(--gold)}
+.catalog-group h3::after{content:'';height:1px;flex:1;background:var(--gold-line)}
+.catalog-card{display:grid;grid-template-columns:1fr 30%;grid-template-rows:auto 1fr;gap:10px 14px;align-items:start;padding:16px;border:1px solid var(--rule);background:var(--surface);border-radius:12px}
+.catalog-card h4{grid-column:1/-1;display:flex;gap:10px;align-items:center;line-height:1.45;font-size:16px;margin:0}
+.catalog-card h4 svg{width:21px;height:21px;flex:none;color:var(--gold);stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.7}
+.catalog-card p{text-wrap:pretty;font-size:14px;line-height:1.7;margin:0}
+.catalog .cat-shot{align-self:center;border-radius:6px;box-shadow:0 0 0 1px var(--rule)}
+.catalog .cat-shot span{right:2px;bottom:2px;padding:3px;border-radius:5px;font-size:0;gap:0}
+.catalog .cat-shot:hover,.catalog .cat-shot:focus-visible{box-shadow:0 0 0 2px var(--gold)}
+@media(max-width:980px){
+ .catalog-grid{grid-template-columns:1fr;gap:30px}
+ .catalog-group{grid-row:auto;grid-template-rows:auto;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .catalog-group h3{grid-column:1/-1}
+ .catalog-links{display:flex;flex-wrap:wrap;gap:8px}
+ .catalog-links a{padding:6px 14px;border:1px solid var(--gold-line);border-radius:20px;color:var(--gold);font-size:14px}
+}
+@media(max-width:660px){
+ .catalog-group{grid-template-columns:1fr}
+ .catalog-card{padding:14px;gap:8px 12px}
+ .catalog-head{margin-bottom:22px}
+}
+@media(max-width:350px){.catalog-card{grid-template-columns:1fr 28%;padding:12px}}
 
 summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 0;font-weight:600;font-size:17px}
 summary::-webkit-details-marker{display:none}
@@ -175,7 +194,7 @@ dialog button:hover{border-color:var(--gold-line);color:var(--gold)}
   .row,.feature,.catalog,.guide-section{padding:48px 0}
   .feature:nth-child(even) .shot{order:0}
   .highlights{grid-template-columns:repeat(2,minmax(0,1fr));padding:8px 0 36px}
-  .catalog-grid,.steps{grid-template-columns:100%}
+  .steps{grid-template-columns:100%}
   .download-card{padding:32px 26px}
   .intro{padding:0}
 }
@@ -209,11 +228,13 @@ dialog button:hover{border-color:var(--gold-line);color:var(--gold)}
 .news-item a,#download p a{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
 #download .signing-note{font-size:14px;margin:16px 0}
 @media(max-width:1100px){
-  header nav{display:flex;margin-left:auto;font-size:13px}
-  header nav a:not([href="#news"]){display:none}
+  header nav{display:flex;margin-left:auto;font-size:13px;gap:14px}
+  header nav a:not([href="#news"]):not([href="#catalog"]){display:none}
 }
 @media(max-width:380px){
   header .bar{gap:4px}
   header .cta{padding:5px 7px}
   header nav{font-size:12px}
 }
+
+@media(max-width:500px){header .bar{flex-wrap:wrap;justify-content:space-between;padding:8px 0;gap:5px}header nav{order:3;width:100%;justify-content:center;gap:32px}header nav a{padding:2px 6px}:root{scroll-padding-top:106px}}
