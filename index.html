@@ -134,21 +134,21 @@
 <div>
 <strong class="badge">Windows 版 配布中</strong>
 <h2>Windows 版をダウンロード</h2>
-<p>0.1.1 のインストーラー版は、設定の「今すぐ更新を確認」から更新できます。0.1.0 の方はアプリを終了し、手動で更新してください。<a href="#news">更新情報を見る</a></p>
+<p>0.1.1 以降のインストーラー版は、設定の「今すぐ更新を確認」から更新できます。0.1.0 の方はアプリを終了し、手動で更新してください。<a href="#news">更新情報を見る</a></p>
 <div class="dl-actions">
-<a class="dl-btn primary" href="https://github.com/StashSuite/VideoAtlas/releases/download/v0.1.2/VideoAtlas-0.1.2-Setup.exe" download>
+<a class="dl-btn primary" href="https://github.com/StashSuite/VideoAtlas/releases/download/v0.1.3/VideoAtlas-0.1.3-Setup.exe" download>
 <strong>インストーラー版</strong>
-<span>VideoAtlas-0.1.2-Setup.exe・約 61.5 MiB</span>
+<span>VideoAtlas-0.1.3-Setup.exe・約 61.5 MiB</span>
 </a>
 </div>
 <p class="signing-note">この公開ベータ版には Windows のコード署名がないため、起動時に「発行元不明」と表示される場合があります。</p>
 <details class="checksums">
 <summary>照合用 SHA-256</summary>
-<p><code>VideoAtlas-0.1.2-Setup.exe</code><br><code>70fbe3bd70d546502e9155795203416c1fde20cae930cd46823a46b51b4d52de</code></p>
+<p><code>VideoAtlas-0.1.3-Setup.exe</code><br><code>3b75158eb12b6240ba7e37ca30b51a1a7d2d72a28e6627b485f4d2d35f000ebf</code></p>
 </details>
-<small style="font-size:13px"><a style="text-decoration:underline;text-underline-offset:3px" href="https://github.com/StashSuite/VideoAtlas/releases/download/v0.1.2/VideoAtlas-0.1.2-sources.zip">同梱ソフトの対応ソース</a></small>
+<small style="font-size:13px"><a style="text-decoration:underline;text-underline-offset:3px" href="https://github.com/StashSuite/VideoAtlas/releases/download/v0.1.3/VideoAtlas-0.1.3-sources.zip">同梱ソフトの対応ソース</a></small>
 </div>
-<dl><dt>バージョン</dt><dd>0.1.2 Public Beta</dd><dt>動作環境</dt><dd>Windows 11 x64<br>WebView2 Runtime</dd><dt>プレビュー保存先</dt><dd>SSD 推奨（設定で変更可）</dd><dt>登録上限</dt><dd>500作品（無料公開ベータ版）</dd><dt>利用条件</dt><dd>無料・期限なし・アカウント不要</dd></dl>
+<dl><dt>バージョン</dt><dd>0.1.3 Public Beta</dd><dt>動作環境</dt><dd>Windows 11 x64<br>WebView2 Runtime</dd><dt>プレビュー保存先</dt><dd>SSD 推奨（設定で変更可）</dd><dt>登録上限</dt><dd>500作品（無料公開ベータ版）</dd><dt>利用条件</dt><dd>無料・期限なし・アカウント不要</dd></dl>
 </div></section>
 <section id="faq" class="wrap row">
 <h2>よくある質問</h2>
@@ -163,6 +163,14 @@
 <details id="ffmpeg"><summary>プレビューが作れないときは？</summary><p>生成用のツール（FFmpeg / ffprobe）は本体に同梱されているため、追加のインストールは不要です。生成に失敗する場合は、元動画のドライブが接続されているか、キャッシュ保存先に十分な空き容量があるかを確認のうえ、「キャッシュ管理」から再試行してください。</p></details>
 </div></section>
 <section id="news" class="wrap row"><h2>更新情報</h2><div class="release-list"><article class="news-item">
+<time datetime="2026-12-18">2026.12.18</time><h3>Windows 版 0.1.3 公開ベータ</h3>
+<ul>
+<li><strong>入力候補</strong>　作品名・品番・出演者・メーカー・レーベル・シリーズ・タグの入力中に、登録済みの候補を最大8件表示します。クリック、または矢印キーと Enter で選べます。</li>
+<li><strong>マップ</strong>　同じフォルダにある「02-」「03-」などの連番動画を、同じ島の中で番号順にまとめます。ファイルは結合されません。</li>
+<li><strong>プレビュー動画</strong>　保存容量の上限を撤廃しました。合計が8GBを超えても古いプレビューは残ります。保存先の空き容量が1GB未満になると生成を停止します。</li>
+</ul>
+<p><a href="#download">0.1.3 をダウンロード</a></p>
+</article><article class="news-item">
 <time datetime="2026-12-17">2026.12.17</time><h3>Windows 版 0.1.2 公開ベータ</h3>
 <p>分割された動画を1作品にまとめて再生できるようになりました。表紙と動画のサムネイルを切り替えて、作品を探せます。</p>
 <p><strong>更新前に編集中の内容を保存し、ライブラリをバックアップしてください。</strong> 更新後のライブラリは旧版では開けません。0.1.1 のインストーラー版では、設定の「今すぐ更新を確認」から「更新して再起動」を選べます。</p>
@@ -170,7 +178,7 @@
 <details><summary>表紙・サムネイルと評価</summary><ul><li>「表紙」と「サムネ」を別々に選べます。表紙を登録しても、動画から選んだサムネイルは残ります。</li><li>一覧やマップで評価とお気に入りを確認できます。設定で非表示にもできます。</li></ul></details>
 <details><summary>作品情報の編集と絞り込み</summary><ul><li>ファイル名を折り返して全文表示し、作品名の直下に品番、最後にタグを配置しました。</li><li>編集中の作品と下書きを保持したまま、出演者、メーカー、レーベル、シリーズ、タグで一覧を絞り込めます。×で元の一覧に戻れます。</li><li>ファイル名から品番を読み取る際に、末尾の連番や Disc 番号を含む表記に対応しました。</li></ul></details>
 <details><summary>フォルダの登録とマップ</summary><ul><li>複数のフォルダをまとめて選択するか、ドラッグ＆ドロップで登録できます。設定画面を開いたまま、確認中でも次のフォルダを追加できます。</li><li>サイドバーとマップの「島の分類」からコレクションを外しました。登録済みのデータは保持されます。</li></ul></details>
-<p><a href="#download">0.1.2 をダウンロード</a></p>
+
 </article><article class="news-item">
 <time datetime="2026-12-17">2026.12.17</time><h3>Windows 版 0.1.1 公開ベータ</h3>
 <p>マップの移動や同時再生の動作を軽量化しました。アプリ内で更新を確認できるようになりました。複数フォルダの絞り込みがすぐに反映され、編集履歴から作品ごとに保存を取り消せます。</p>
