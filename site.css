@@ -54,7 +54,7 @@ p{color:var(--muted);margin:16px 0 0;line-height:1.9}
 figure{min-width:0;margin:0}
 .stage{position:relative;border-radius:12px;padding:6px;background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.02));box-shadow:0 24px 64px rgba(0,0,0,.55),0 0 0 1px var(--rule)}
 #screens [hidden]{display:none}
-#screens video{display:block;width:100%;height:auto;aspect-ratio:8/5;background:#0a0c11;border-radius:8px}
+#screens video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0a0c11;border-radius:8px}
 #screens video:focus-visible{outline:3px solid var(--gold)}
 #screens video:fullscreen{height:100%;object-fit:contain;border-radius:0}
 .controls-bar{justify-content:space-between;gap:12px;border-bottom:1px solid var(--rule);margin-top:4px;flex-wrap:wrap}

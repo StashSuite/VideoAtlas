@@ -11,7 +11,7 @@ const video = document.querySelector('#screens video')
 const still = document.querySelector('#screens .shot')
 const muteBtn = document.querySelector('#mute-toggle')
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
-video.poster = shots[0].src
+
 let resume = !reduced.matches
 
 function syncSound() {
