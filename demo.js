@@ -1,9 +1,9 @@
 const captions = [
   document.querySelector('#caption').textContent,
-  '2,400作品を48の島に分けた表示例です。中央に「ライブ」の島が見えます。',
-  'グループごとに四角く並べる「整列」表示。Motionで全作品が同時に動きます。',
-  '「ライブ」の島に集まった74作品。ライブ映像に寄ってみます。',
-  'ライブ映像が全画面に。ホイールを手前に回すとマップへ戻れます。'
+  'ジャンルごとに動画をまとめた作品マップです。',
+  '「整列」では、グループごとに動画が四角く並びます。',
+  '「空と水」の島を拡大。虹や滝、オーロラの映像が並びます。',
+  'オーロラを全画面で再生。ホイールを手前に回すとマップに戻ります。'
 ]
 const modes = [...document.querySelectorAll('.modes button')]
 const shots = [...document.querySelectorAll('#screens img')]
