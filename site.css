@@ -107,7 +107,7 @@ kbd{border:1px solid #6b7080;background:var(--surface-2);border-radius:5px;paddi
 .catalog-group h3{display:flex;align-items:center;gap:12px;font-size:18px;margin-bottom:4px}
 .catalog-group h3 span{font:600 13px 'Segoe UI',sans-serif;letter-spacing:.06em;color:var(--gold)}
 .catalog-group h3::after{content:'';height:1px;flex:1;background:var(--gold-line)}
-.catalog-card{display:grid;grid-template-columns:1fr 30%;grid-template-rows:auto 1fr;gap:10px 14px;align-items:start;padding:16px;border:1px solid var(--rule);background:var(--surface);border-radius:12px}
+.catalog-card{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:10px 14px;align-items:start;padding:16px;border:1px solid var(--rule);background:var(--surface);border-radius:12px}
 .catalog-card h4{grid-column:1/-1;display:flex;gap:10px;align-items:center;line-height:1.45;font-size:16px;margin:0}
 .catalog-card h4 svg{width:21px;height:21px;flex:none;color:var(--gold);stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.7}
 .catalog-card p{text-wrap:pretty;font-size:14px;line-height:1.7;margin:0}
@@ -126,7 +126,7 @@ kbd{border:1px solid #6b7080;background:var(--surface-2);border-radius:5px;paddi
  .catalog-card{padding:14px;gap:8px 12px}
  .catalog-head{margin-bottom:22px}
 }
-@media(max-width:350px){.catalog-card{grid-template-columns:1fr 28%;padding:12px}}
+@media(max-width:350px){.catalog-card{padding:12px}}
 
 summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 0;font-weight:600;font-size:17px}
 summary::-webkit-details-marker{display:none}
@@ -238,3 +238,7 @@ dialog button:hover{border-color:var(--gold-line);color:var(--gold)}
 }
 
 @media(max-width:500px){header .bar{flex-wrap:wrap;justify-content:space-between;padding:8px 0;gap:5px}header nav{order:3;width:100%;justify-content:center;gap:32px}header nav a{padding:2px 6px}:root{scroll-padding-top:106px}}
+
+.catalog .cat-shot{aspect-ratio:2;align-self:end;border-radius:8px;background:#101216}
+.catalog .cat-shot img{position:absolute;max-width:none;width:var(--zoom);left:var(--left);top:var(--top)}
+.catalog .cat-shot span{right:6px;bottom:6px;padding:5px}
