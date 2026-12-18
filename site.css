@@ -242,3 +242,6 @@ dialog button:hover{border-color:var(--gold-line);color:var(--gold)}
 .catalog .cat-shot{aspect-ratio:2;align-self:end;border-radius:8px;background:#101216}
 .catalog .cat-shot img{position:absolute;max-width:none;width:var(--zoom);left:var(--left);top:var(--top)}
 .catalog .cat-shot span{right:6px;bottom:6px;padding:5px}
+
+footer.wrap.bar{flex-wrap:wrap;padding-block:16px}
+@media(max-width:680px){footer .store-privacy{order:3;flex-basis:100%}}
