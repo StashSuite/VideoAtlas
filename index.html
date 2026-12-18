@@ -142,19 +142,19 @@
 <h2>Windows 版をダウンロード</h2>
 <p>0.1.1 以降のインストーラー版は、設定の「今すぐ更新を確認」から更新できます。0.1.0 の方はアプリを終了し、手動で更新してください。<a href="#news">更新情報を見る</a></p>
 <div class="dl-actions">
-<a class="dl-btn primary" href="https://github.com/StashSuite/VideoAtlas/releases/download/v0.1.3/VideoAtlas-0.1.3-Setup.exe" download>
+<a class="dl-btn primary" href="https://github.com/StashSuite/VideoAtlas/releases/download/v0.1.4/VideoAtlas-0.1.4-Setup.exe" download>
 <strong>インストーラー版</strong>
-<span>VideoAtlas-0.1.3-Setup.exe・約 61.5 MiB</span>
+<span>VideoAtlas-0.1.4-Setup.exe・約 61.5 MiB</span>
 </a>
 </div>
 <p class="signing-note">この公開ベータ版には Windows のコード署名がないため、起動時に「発行元不明」と表示される場合があります。</p>
 <details class="checksums">
 <summary>照合用 SHA-256</summary>
-<p><code>VideoAtlas-0.1.3-Setup.exe</code><br><code>cfaa39cad7163fcb07346b064ad9e03960e6b011f432bd259d418be5d2ebec74</code></p>
+<p><code>VideoAtlas-0.1.4-Setup.exe</code><br><code>6c97be8706f1ca71106a227ea7069ef790c896d2f48ebae4f55dcd4ec83dfbef</code></p>
 </details>
-<small style="font-size:13px"><a style="text-decoration:underline;text-underline-offset:3px" href="https://github.com/StashSuite/VideoAtlas/releases/download/v0.1.3/VideoAtlas-0.1.3-sources.zip">同梱ソフトの対応ソース</a></small>
+<small style="font-size:13px"><a style="text-decoration:underline;text-underline-offset:3px" href="https://github.com/StashSuite/VideoAtlas/releases/download/v0.1.4/VideoAtlas-0.1.4-sources.zip">同梱ソフトの対応ソース</a></small>
 </div>
-<dl><dt>バージョン</dt><dd>0.1.3 Public Beta</dd><dt>動作環境</dt><dd>Windows 11 x64<br>WebView2 Runtime</dd><dt>プレビュー保存先</dt><dd>SSD 推奨（設定で変更可）</dd><dt>登録上限</dt><dd>500作品（無料公開ベータ版）</dd><dt>利用条件</dt><dd>無料・期限なし・アカウント不要</dd></dl>
+<dl><dt>バージョン</dt><dd>0.1.4 Public Beta</dd><dt>動作環境</dt><dd>Windows 11 x64<br>WebView2 Runtime</dd><dt>プレビュー保存先</dt><dd>SSD 推奨（設定で変更可）</dd><dt>登録上限</dt><dd>新規ライブラリは200作品<br>0.1.3以前に作成したライブラリは500作品</dd><dt>利用条件</dt><dd>無料・期限なし・アカウント不要</dd></dl>
 </div></section>
 <section id="faq" class="wrap row">
 <h2>よくある質問</h2>
@@ -163,21 +163,26 @@
 <details><summary>外部通信ではどのような情報が送られますか？</summary><p>更新やお知らせを手動で確認したときや、自動確認をオンにして起動したときは、GitHubに接続します。通常のウェブサイト閲覧と同様に、接続先にはIPアドレスが伝わります。お知らせの既読状況はPC内に保存されます。</p><p>Stash-boxなどの外部連携は初期設定でオフです。利用するときは、設定した接続先に照合用の情報を送信します。</p></details>
 <details><summary>元の動画ファイルが変更・削除されることはありますか？</summary><p>フォルダを登録したりタグを編集したりしても、元の動画は移動・変更・削除されません。</p></details>
 <details><summary>作品名や出演者・タグを自動取得（スクレイピング）できますか？</summary><p>はい。<a href="#scraping">作品情報の取り込み方</a>をご覧ください。保存する項目は自分で選べます。</p></details>
-<details><summary>無料ベータ版では何作品まで登録できますか？</summary><p>上限は500作品です。利用期限はなく、バックアップやデータの取り出しもできます。将来的に無制限の有償版をリリースする予定です。</p></details>
+<details><summary>無料ベータ版では何作品まで登録できますか？</summary><p>0.1.4から新しく作成するライブラリは200作品までです。0.1.3以前に作成したライブラリは、更新時の登録数が0件でも引き続き500作品まで使えます。判定はライブラリごとに行います。利用期限はなく、バックアップやデータの取り出しもできます。将来的に無制限の有償版をリリースする予定です。</p></details>
 <details><summary>プレビューの保存先は変更できますか？</summary><p>設定の「キャッシュ」で変更できます。初期設定はPC内のアプリ用データフォルダです。保存先には読み込みの速い <strong>SSD</strong> をおすすめします。不要なデータは「キャッシュ管理」で削除できます。</p></details>
 <details><summary>プレビューは全作品に必要ですか？</summary><p>表紙だけでも探せます。設定の「キャッシュ」で、プレビューを作る範囲を「全作品」「指定フォルダ」「お気に入り」「表示した作品」から選べます。</p></details>
 <details id="ffmpeg"><summary>プレビューが作れないときは？</summary><p>元の動画があるドライブの接続と、保存先の空き容量を確認し、「キャッシュ管理」から再試行してください。FFmpegとffprobeは同梱されているので、追加のインストールは不要です。</p></details>
 </div></section>
 <section id="news" class="wrap row"><h2>更新情報</h2><div class="release-list"><article class="news-item">
+<time datetime="2026-12-18">2026.12.18</time><h3>Windows 版 0.1.4 公開ベータ</h3>
+<p><strong>0.1.3以前に作成したライブラリは、更新後も500作品まで使えます。</strong>登録済みの作品が削除されることはありません。</p>
+<p>0.1.4から新しく作成するライブラリの上限は200作品です。作品マップ、Motion、バックアップは引き続き無料で使えます。</p>
+<p>プレイヤーから、同じフォルダー内の前後のファイルに移動できるようになりました。</p>
+<p><a href="#download">0.1.4 をダウンロード</a></p>
+</article><article class="news-item">
 <time datetime="2026-12-18">2026.12.18</time><h3>Windows 版 0.1.3 公開ベータ</h3>
 <p>マップを縮小すると作品名や背景の帯が消え、評価とお気に入りが小さく表示されます。拡大すると作品情報が戻ります。</p>
-<p><strong>すでに 0.1.3 をお使いの方は、アプリを終了し、最新版のインストーラーで「修復」を選んでください。</strong></p>
 <ul>
 <li><strong>入力候補</strong>　作品名・品番・出演者・メーカー・レーベル・シリーズ・タグの入力中に、登録済みの候補を最大8件表示します。クリック、または矢印キーと Enter で選べます。</li>
 <li><strong>マップ</strong>　同じフォルダにある「02-」「03-」などの連番動画を、同じ島の中で番号順にまとめます。ファイルは結合されません。</li>
 <li><strong>プレビュー動画</strong>　保存容量の上限を撤廃しました。合計が8GBを超えても古いプレビューは残ります。保存先の空き容量が1GB未満になると生成を停止します。</li>
 </ul>
-<p><a href="#download">0.1.3 をダウンロード</a></p>
+
 </article><article class="news-item">
 <time datetime="2026-12-17">2026.12.17</time><h3>Windows 版 0.1.2 公開ベータ</h3>
 <p>分割された動画を1作品にまとめて再生できるようになりました。表紙と動画のサムネイルを切り替えて、作品を探せます。</p>
