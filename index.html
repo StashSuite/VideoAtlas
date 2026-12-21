@@ -149,8 +149,8 @@
 <h2 id="edition-title">何本の動画を管理しますか？</h2>
 <p>作品マップ、Motion、ダイブはどちらでも使えます。</p>
 <div class="edition-grid">
-<article><h3>無料ベータ版</h3><strong>新規ライブラリは200作品まで</strong>
-<p>利用期限はありません。外部サイトから作品情報を取得したい方はこちら。0.1.3以前に作ったライブラリは引き続き500作品まで使えます。</p>
+<article><h3>無料ベータ版</h3><strong>新規ライブラリは200本まで</strong>
+<p>利用期限はありません。外部サイトから作品情報を取得したい方はこちら。</p>
 <a class="btn ghost" href="#download">無料版のダウンロードへ</a></article>
 <article><h3>Microsoft Store版</h3><strong>登録数無制限・買い切り</strong>
 <p>200本を超える動画も、ひとつの作品マップで見渡せます。外部サイトからの作品情報取得には対応していません。</p>
@@ -176,7 +176,7 @@
 </details>
 <small style="font-size:13px"><a style="text-decoration:underline;text-underline-offset:3px" href="https://github.com/StashSuite/VideoAtlas/releases/download/v0.1.4/VideoAtlas-0.1.4-sources.zip">同梱ソフトの対応ソース</a></small>
 </div>
-<dl><dt>バージョン</dt><dd>0.1.4 Public Beta</dd><dt>動作環境</dt><dd>Windows 11 x64<br>WebView2 Runtime</dd><dt>プレビュー保存先</dt><dd>SSD 推奨（設定で変更可）</dd><dt>登録上限</dt><dd>新規ライブラリは200作品<br>0.1.3以前に作成したライブラリは500作品</dd><dt>利用条件</dt><dd>無料・期限なし・アカウント不要</dd></dl>
+<dl><dt>バージョン</dt><dd>0.1.4 Public Beta</dd><dt>動作環境</dt><dd>Windows 11 x64<br>WebView2 Runtime</dd><dt>プレビュー保存先</dt><dd>SSD 推奨（設定で変更可）</dd><dt>登録上限</dt><dd>新規ライブラリは200本まで</dd><dt>利用条件</dt><dd>無料・期限なし・アカウント不要</dd></dl>
 </div></section>
 <section id="faq" class="wrap row">
 <h2>よくある質問</h2>
@@ -185,15 +185,15 @@
 <details><summary>外部通信ではどのような情報が送られますか？</summary><p>無料版で更新やお知らせを手動で確認したときや、自動確認をオンにして起動したときは、GitHubに接続します。通常のウェブサイト閲覧と同様に、接続先にはIPアドレスが伝わります。お知らせの既読状況はPC内に保存されます。</p><p>Stash-boxなどの外部連携は初期設定でオフです。利用するときは、設定した接続先に照合用の情報を送信します。</p></details>
 <details><summary>元の動画ファイルが変更・削除されることはありますか？</summary><p>フォルダを登録したりタグを編集したりしても、元の動画は移動・変更・削除されません。</p></details>
 <details><summary>作品名や出演者・タグを自動取得（スクレイピング）できますか？</summary><p>無料版のみ対応しています。<a href="#scraping">作品情報の取り込み方</a>をご覧ください。保存する項目は自分で選べます。</p></details>
-<details><summary>無料ベータ版では何作品まで登録できますか？</summary><p>0.1.4から新しく作成するライブラリは200作品までです。0.1.3以前に作成したライブラリは、更新時の登録数が0件でも引き続き500作品まで使えます。判定はライブラリごとに行います。利用期限はなく、バックアップやデータの取り出しもできます。将来的に無制限の有償版をリリースする予定です。</p></details>
+<details><summary>無料ベータ版では動画を何本まで登録できますか？</summary><p>新しく作成するライブラリには、動画を200本まで登録できます。利用期限はなく、バックアップやデータの取り出しもできます。登録本数に上限のない<a href="#editions">Microsoft Store版</a>もあります。</p></details>
 <details><summary>プレビューの保存先は変更できますか？</summary><p>設定の「キャッシュ」で変更できます。初期設定はPC内のアプリ用データフォルダです。保存先には読み込みの速い <strong>SSD</strong> をおすすめします。不要なデータは「キャッシュ管理」で削除できます。</p></details>
 <details><summary>プレビューは全作品に必要ですか？</summary><p>表紙だけでも探せます。設定の「キャッシュ」で、プレビューを作る範囲を「全作品」「指定フォルダ」「お気に入り」「表示した作品」から選べます。</p></details>
 <details id="ffmpeg"><summary>プレビューが作れないときは？</summary><p>元の動画があるドライブの接続と、保存先の空き容量を確認し、「キャッシュ管理」から再試行してください。FFmpegとffprobeは同梱されているので、追加のインストールは不要です。</p></details>
 </div></section>
 <section id="news" class="wrap row"><h2>更新情報</h2><div class="release-list"><article class="news-item">
 <time datetime="2026-12-18">2026.12.18</time><h3>Windows 版 0.1.4 公開ベータ</h3>
-<p><strong>0.1.3以前に作成したライブラリは、更新後も500作品まで使えます。</strong>登録済みの作品が削除されることはありません。</p>
-<p>0.1.4から新しく作成するライブラリの上限は200作品です。作品マップ、Motion、バックアップは引き続き無料で使えます。</p>
+<p>0.1.4から、新規ライブラリの登録上限は200本です。更新しても登録済みの動画は削除されません。</p>
+<p>作品マップ、Motion、バックアップは引き続き無料で使えます。</p>
 <p>プレイヤーから、同じフォルダー内の前後のファイルに移動できるようになりました。</p>
 <p><a href="#download">0.1.4 をダウンロード</a></p>
 </article><article class="news-item">
