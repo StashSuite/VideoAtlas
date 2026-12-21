@@ -7,14 +7,21 @@
 <meta name="theme-color" content="#101115">
 <title>VideoAtlas｜PCの動画を探してそのまま再生できる Windows アプリ</title>
 <meta name="description" content="VideoAtlasはWindows 11用の動画管理・再生アプリです。PCに保存した動画を動くサムネイルで見比べ、ホイールを回すとそのまま全画面で再生できます。">
-<link rel="icon" href="mark.svg"><link rel="stylesheet" href="site.css?v=55cac091"><script defer src="demo.js?v=db23a3ee"></script>
+<link rel="canonical" href="https://stashsuite.github.io/VideoAtlas/">
+<meta property="og:title" content="VideoAtlas｜動画を地図のように探して、ズームで再生">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://stashsuite.github.io/VideoAtlas/">
+<meta property="og:description" content="動くサムネイルを見比べて、ホイールで本編へ。Windows 11向け。無料版と登録数無制限のMicrosoft Store版があります。">
+<meta property="og:image" content="https://stashsuite.github.io/VideoAtlas/map-46fffa6a.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="site.css?v=store1221"><script defer src="demo.js?v=db23a3ee"></script>
 </head>
 <body>
 <a class="skip" href="#main">本文へ</a>
 <header id="top"><div class="wrap bar">
 <a class="logo" href="#top"><img src="mark.svg" alt="" width="30" height="30">VideoAtlas</a>
 <nav aria-label="メイン"><a href="#screens">操作動画</a><a href="#catalog">機能一覧</a><a href="#scraping">スクレイピング</a><a href="#guide">使い方</a><a href="#faq">よくある質問</a><a href="#news">更新情報</a></nav>
-<a class="cta" href="#download">ダウンロード</a>
+<a class="cta" href="#editions">無料版とStore版</a>
 </div></header>
 <main id="main">
 <section class="hero-band">
@@ -25,13 +32,15 @@
 <p>PCに保存した動画を、動くサムネイルで見比べる。気になる一本にマウスを合わせてホイールを回すと、見ていた場面の近くから本編が始まります。</p>
 <p>もう少し寄れば全画面。ホイールを手前に回すと、元のマップに戻ります。</p>
 <div class="hero-actions">
-<a class="btn primary" href="#download">ダウンロード</a>
-<a class="btn ghost" href="#features">主な機能</a>
+<a class="btn primary" href="https://apps.microsoft.com/detail/9pbk3wdhb4cl?hl=ja-JP&amp;gl=JP&amp;cid=vawebhero">Microsoft Storeで購入</a>
+<a class="btn ghost" href="#download">無料で試す</a>
+</div>
+<div class="edition-link">Store版は買い切りで登録数無制限。<a href="#editions">無料版との違い</a>
 </div>
 <ul class="facts" aria-label="基本仕様">
 <li>PC内で管理</li>
 <li>動画の移動は不要</li>
-<li>アカウント不要</li>
+<li>Windows 11</li>
 </ul>
 </div>
 <figure id="screens">
@@ -120,7 +129,7 @@
 </section>
 </div></section></section>
 <section id="scraping" class="wrap guide-section">
-<div class="section-head"><h2>作品情報の取得（スクレイピング）</h2><p>作品ページから品番・タイトル・出演者・タグ・表紙を取り込めます。結果を確認し、必要な項目だけを保存できます。</p></div>
+<div class="section-head"><h2>作品情報の取得（無料版のみ）</h2><p>作品ページから品番・タイトル・出演者・タグ・表紙を取り込めます。結果を確認し、必要な項目だけを保存できます。</p></div>
 <ol class="steps">
 <li><span class="step-no" aria-hidden="true">01</span><h3>作品ページを開く</h3><p>アプリ内の「隔離小窓」で作品ページを開きます。取り込む場所が違っていたら、正しい箇所をクリックして修正できます。</p></li>
 <li><span class="step-no" aria-hidden="true">02</span><h3>同じサイトからまとめて取り込む</h3><p>項目の位置を「書式ルール」として保存すると、同じサイトから複数の作品情報をまとめて取り込めます。</p></li>
@@ -136,10 +145,23 @@
 <li><span class="step-no" aria-hidden="true">03</span><h3>本編を再生してしおりを付ける</h3><p>マップで「ダイブ」をオンにし、サムネイルをクリックするかホイールを奥に回します。再生中に <kbd>B</kbd> キーを押すと、サイドバーのしおりからその場面に戻れます。</p></li>
 </ol>
 </section>
+<section id="editions" class="wrap" aria-labelledby="edition-title">
+<h2 id="edition-title">何本の動画を管理しますか？</h2>
+<p>作品マップ、Motion、ダイブはどちらでも使えます。</p>
+<div class="edition-grid">
+<article><h3>無料ベータ版</h3><strong>新規ライブラリは200作品まで</strong>
+<p>利用期限はありません。外部サイトから作品情報を取得したい方はこちら。0.1.3以前に作ったライブラリは引き続き500作品まで使えます。</p>
+<a class="btn ghost" href="#download">無料版のダウンロードへ</a></article>
+<article><h3>Microsoft Store版</h3><strong>登録数無制限・買い切り</strong>
+<p>200本を超える動画も、ひとつの作品マップで見渡せます。外部サイトからの作品情報取得には対応していません。</p>
+<a class="btn primary" href="https://apps.microsoft.com/detail/9pbk3wdhb4cl?hl=ja-JP&amp;gl=JP&amp;cid=vawebcompare">Microsoft Storeで価格を見る</a></article>
+</div>
+<details><summary>無料版のライブラリを引き継ぐには？</summary><p>まず無料版でバックアップを作成します。次に、Store版で最初の動画を登録する前に「無料版から引き継ぐ」を選んでください。</p></details>
+</section>
 <section id="download"><div class="wrap download-card">
 <div>
-<strong class="badge">Windows 版 配布中</strong>
-<h2>Windows 版をダウンロード</h2>
+<strong class="badge">Windows 11 用・無料版</strong>
+<h2>無料ベータ版をダウンロード</h2>
 <p>0.1.1 以降のインストーラー版は、設定の「今すぐ更新を確認」から更新できます。0.1.0 の方はアプリを終了し、手動で更新してください。<a href="#news">更新情報を見る</a></p>
 <div class="dl-actions">
 <a class="dl-btn primary" href="https://github.com/StashSuite/VideoAtlas/releases/download/v0.1.4/VideoAtlas-0.1.4-Setup.exe" download>
@@ -159,10 +181,10 @@
 <section id="faq" class="wrap row">
 <h2>よくある質問</h2>
 <div>
-<details><summary>動画ファイルや視聴履歴は外部に送信されますか？</summary><p>いいえ。動画の管理・検索・再生はすべてお使いのPC内で完結します。</p><p>アプリの更新やお知らせの確認にはGitHubを利用しますが、動画ファイルや作品情報、視聴履歴が送信されることはありません。自動確認は初期設定でオフになっています。</p></details>
-<details><summary>外部通信ではどのような情報が送られますか？</summary><p>更新やお知らせを手動で確認したときや、自動確認をオンにして起動したときは、GitHubに接続します。通常のウェブサイト閲覧と同様に、接続先にはIPアドレスが伝わります。お知らせの既読状況はPC内に保存されます。</p><p>Stash-boxなどの外部連携は初期設定でオフです。利用するときは、設定した接続先に照合用の情報を送信します。</p></details>
+<details><summary>動画ファイルや視聴履歴は外部に送信されますか？</summary><p>いいえ。動画の管理・検索・再生はすべてお使いのPC内で完結します。</p><p>無料版の更新やお知らせの確認にはGitHubを利用しますが、動画ファイルや作品情報、視聴履歴が送信されることはありません。自動確認は初期設定でオフになっています。</p></details>
+<details><summary>外部通信ではどのような情報が送られますか？</summary><p>無料版で更新やお知らせを手動で確認したときや、自動確認をオンにして起動したときは、GitHubに接続します。通常のウェブサイト閲覧と同様に、接続先にはIPアドレスが伝わります。お知らせの既読状況はPC内に保存されます。</p><p>Stash-boxなどの外部連携は初期設定でオフです。利用するときは、設定した接続先に照合用の情報を送信します。</p></details>
 <details><summary>元の動画ファイルが変更・削除されることはありますか？</summary><p>フォルダを登録したりタグを編集したりしても、元の動画は移動・変更・削除されません。</p></details>
-<details><summary>作品名や出演者・タグを自動取得（スクレイピング）できますか？</summary><p>はい。<a href="#scraping">作品情報の取り込み方</a>をご覧ください。保存する項目は自分で選べます。</p></details>
+<details><summary>作品名や出演者・タグを自動取得（スクレイピング）できますか？</summary><p>無料版のみ対応しています。<a href="#scraping">作品情報の取り込み方</a>をご覧ください。保存する項目は自分で選べます。</p></details>
 <details><summary>無料ベータ版では何作品まで登録できますか？</summary><p>0.1.4から新しく作成するライブラリは200作品までです。0.1.3以前に作成したライブラリは、更新時の登録数が0件でも引き続き500作品まで使えます。判定はライブラリごとに行います。利用期限はなく、バックアップやデータの取り出しもできます。将来的に無制限の有償版をリリースする予定です。</p></details>
 <details><summary>プレビューの保存先は変更できますか？</summary><p>設定の「キャッシュ」で変更できます。初期設定はPC内のアプリ用データフォルダです。保存先には読み込みの速い <strong>SSD</strong> をおすすめします。不要なデータは「キャッシュ管理」で削除できます。</p></details>
 <details><summary>プレビューは全作品に必要ですか？</summary><p>表紙だけでも探せます。設定の「キャッシュ」で、プレビューを作る範囲を「全作品」「指定フォルダ」「お気に入り」「表示した作品」から選べます。</p></details>

@@ -245,3 +245,13 @@ dialog button:hover{border-color:var(--gold-line);color:var(--gold)}
 
 footer.wrap.bar{flex-wrap:wrap;padding-block:16px}
 @media(max-width:680px){footer .store-privacy{order:3;flex-basis:100%}}
+.edition-link{margin-top:14px;color:var(--muted);font-size:14px}
+.edition-link a{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+#editions{padding:48px 0 16px}
+.edition-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;margin:24px 0}
+.edition-grid article{display:flex;flex-direction:column;align-items:flex-start;background:var(--surface);padding:clamp(18px,3vw,34px);border:1px solid var(--rule);border-radius:16px}
+.edition-grid article:last-child{border-color:var(--gold-line);background:linear-gradient(135deg,#27221e,var(--surface))}
+.edition-grid h3{font-size:21px;margin:0 0 8px}
+.edition-grid strong{color:var(--gold)}
+.edition-grid p{margin:14px 0 24px;color:var(--muted)}
+.edition-grid .btn{margin-top:auto}
